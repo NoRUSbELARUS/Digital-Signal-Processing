@@ -1,0 +1,9 @@
+# Build output / IDE / archives
+bin/
+obj/
+.idea/
+.vs/
+*.user
+*.suo
+*.zip
+*_wpftmp.csproj

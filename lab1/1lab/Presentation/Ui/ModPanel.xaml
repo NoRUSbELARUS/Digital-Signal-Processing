@@ -1,0 +1,29 @@
+<UserControl x:Class="SynthApp.Presentation.Ui.ModPanel"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="clr-namespace:SynthApp.Presentation.Ui">
+    <Grid>
+        <Grid x:Name="EmptyPanel">
+            <Button Content="+ Модуляция" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="0,8,0,0"
+                    Click="OnAddClick"/>
+        </Grid>
+
+        <StackPanel x:Name="ActivePanel">
+            <Grid Height="32">
+                <TextBlock Text="Модуляция" FontWeight="SemiBold" FontSize="14" VerticalAlignment="Center"
+                           Foreground="{DynamicResource AccentBrush}"/>
+                <Button Content="Убрать модуляцию" Style="{StaticResource TextButton}"
+                        HorizontalAlignment="Right" VerticalAlignment="Center" Click="OnRemoveClick"/>
+            </Grid>
+
+            <ComboBox x:Name="TargetBox" SelectedValuePath="Value" DisplayMemberPath="Label"
+                      SelectionChanged="OnTargetSelected"/>
+            <ComboBox x:Name="WaveBox" SelectedValuePath="Value" DisplayMemberPath="Label"
+                      SelectionChanged="OnWaveSelected"/>
+
+            <ui:ParamSlider x:Name="FreqSlider" Label="Частота модуляции" Unit="Гц" Minimum="0.1" Maximum="50" Margin="0,6,0,0"/>
+            <ui:ParamSlider x:Name="DepthSlider" Label="Глубина" Minimum="0" Maximum="1" Margin="0,6,0,0"/>
+            <ui:ParamSlider x:Name="DutySlider" Label="Скважность (duty)" Minimum="0.05" Maximum="0.95" Margin="0,6,0,0"/>
+        </StackPanel>
+    </Grid>
+</UserControl>
