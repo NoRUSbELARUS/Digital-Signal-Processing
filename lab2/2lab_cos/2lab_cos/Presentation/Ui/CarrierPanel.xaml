@@ -1,0 +1,18 @@
+<UserControl x:Class="SignalLab2.Presentation.Ui.CarrierPanel"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="clr-namespace:SignalLab2.Presentation.Ui">
+    <StackPanel>
+        <Grid Height="32">
+            <TextBlock Text="Несущий сигнал" FontWeight="SemiBold" FontSize="14" VerticalAlignment="Center"
+                       Foreground="{DynamicResource AccentBrush}"/>
+        </Grid>
+
+        <ComboBox x:Name="WaveBox" SelectedValuePath="Value" DisplayMemberPath="Label"
+                  SelectionChanged="OnWaveSelected"/>
+
+        <ui:ParamSlider x:Name="FreqSlider" Label="Частота" Unit="Гц" Minimum="20" Maximum="4000" Margin="0,6,0,0"/>
+        <ui:ParamSlider x:Name="AmpSlider" Label="Амплитуда" Minimum="0" Maximum="1" Margin="0,6,0,0"/>
+        <ui:ParamSlider x:Name="DutySlider" Label="Скважность (duty)" Minimum="0.05" Maximum="0.95" Margin="0,6,0,0"/>
+    </StackPanel>
+</UserControl>

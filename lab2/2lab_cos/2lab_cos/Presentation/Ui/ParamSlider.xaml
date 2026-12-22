@@ -1,0 +1,12 @@
+<UserControl x:Class="SignalLab2.Presentation.Ui.ParamSlider"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <StackPanel>
+        <Grid>
+            <TextBlock x:Name="LabelText" FontSize="12" Foreground="{DynamicResource MutedBrush}"/>
+            <TextBlock x:Name="ValueText" FontSize="12" HorizontalAlignment="Right"
+                       Foreground="{DynamicResource ValueBrush}"/>
+        </Grid>
+        <Slider x:Name="Slider" ValueChanged="OnSliderValueChanged"/>
+    </StackPanel>
+</UserControl>
